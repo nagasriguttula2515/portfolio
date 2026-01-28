@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Naga Sri Guttula | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <h2 class="logo">Naga Sri Guttulas</h2>
+        <ul class="nav-links">
+            <li><a href="#" onclick="showTab('about')">Home</a></li>
+            <li><a href="#" onclick="showTab('education')">Education</a></li>
+            <li><a href="#" onclick="showTab('skills')">Skills</a></li>
+            <li><a href="#" onclick="showTab('contact')">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="header">
+    <div class="container">
+        <img src="photo.jpg" class="profile-pic">
+        <div>
+            <h1>Computer Science Graduate</h1>
+            <p>Fresher aspiring Software Engineer</p>
+        </div>
+    </div>
+</header>
+
+<!-- CONTENT AREA -->
+<div class="content">
+
+    <!-- ABOUT -->
+    <section id="about" class="tab active">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science student pursuing B.Sc (Computers) at Aditya Degree College.
+            Passionate about software development and eager to start my career.
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="tab">
+        <h2>Education</h2>
+        <ul>
+            <li>B.Sc (Computers) – Aditya Degree College (CGPA: 8.3)</li>
+            <li>Intermediate – Sri Chaitanya Junior College (73%)</li>
+            <li>SSC – Government High School (GPA: 9.2)</li>
+        </ul>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="tab">
+        <h2>Skills</h2>
+        <ul>
+            <li>C, Java, Python (Basics)</li>
+            <li>MERN Stack</li>
+            <li>Teamwork, Self-motivation</li>
+        </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="tab">
+        <h2>Internship & Project</h2>
+        <p>
+            MERN Full Stack Intern – ADHOC Network Ltd<br>
+            Built a To-Do List application using REST APIs.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="tab">
+        <h2>Contact</h2>
+        <p>Email: nagasriguttula123@gmail.com</p>
+        <p>Phone: +91 8328208534</p>
+        <p>Location: Andhra Pradesh</p>
+    </section>
+
+</div>
+
+<footer class="footer">
+    © 2026 Naga Sri Guttula
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+    function showTab(tabId) {
+        const tabs = document.querySelectorAll('.tab');
+        tabs.forEach(tab => tab.classList.remove('active'));
+        document.getElementById(tabId).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
